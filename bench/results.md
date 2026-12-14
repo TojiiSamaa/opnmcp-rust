@@ -2,12 +2,12 @@
 
 | Mesure | TypeScript (Yutho) | Rust (Toji) |
 |---|---:|---:|
-| Démarrage | 216 | 8,1 |
-| Liste des outils (médiane) | 10,5 | 2,59 |
-| Liste des outils (p95) | 14,9 | 3,51 |
-| Appels par seconde | 506 | 7 789 |
-| Appels par seconde, 16 en parallèle | 710 | 13 047 |
-| Mémoire | 183 | 17,2 |
+| Démarrage | 179 | 5,5 |
+| Liste des outils (médiane) | 8,19 | 2,15 |
+| Liste des outils (p95) | 9,31 | 2,31 |
+| Appels par seconde | 641 | 10 002 |
+| Appels par seconde, 16 en parallèle | 1 003 | 20 544 |
+| Mémoire | 182 | 17,1 |
 | Taille du livrable | 1 080 | 7 360 |
 | Outils exposés | 209 | 209 |
 | Lignes de code | 6 098 | 13 555 |
