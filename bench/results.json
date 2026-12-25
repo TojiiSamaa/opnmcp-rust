@@ -1,17 +1,17 @@
 {
-  "generated": "2026-12-24T12:33:21.674Z",
+  "generated": "2026-12-25T12:18:59.324Z",
   "node": "v22.24.0",
   "platform": "linux-x64",
   "ts": {
     "label": "TypeScript (Yutho)",
     "server": "osmcp",
     "tools": 209,
-    "startup_ms": 169.8,
-    "list_median_ms": 8.035,
-    "list_p95_ms": 9.293,
-    "calls_per_s": 631,
-    "concurrent_calls_per_s": 1011,
-    "rss_mb": 181.1,
+    "startup_ms": 215,
+    "list_median_ms": 9.568,
+    "list_p95_ms": 11.095,
+    "calls_per_s": 603,
+    "concurrent_calls_per_s": 910,
+    "rss_mb": 170.9,
     "loc": 6098,
     "size_kb": 1080
   },
@@ -19,13 +19,13 @@
     "label": "Rust (Toji)",
     "server": "osmcp",
     "tools": 209,
-    "startup_ms": 5.5,
-    "list_median_ms": 2.089,
-    "list_p95_ms": 2.29,
-    "calls_per_s": 10480,
-    "concurrent_calls_per_s": 20960,
-    "rss_mb": 17.4,
+    "startup_ms": 6.2,
+    "list_median_ms": 2.291,
+    "list_p95_ms": 2.488,
+    "calls_per_s": 8961,
+    "concurrent_calls_per_s": 15115,
+    "rss_mb": 17,
     "loc": 13555,
-    "size_kb": 7360
+    "size_kb": 7321
   }
 }
